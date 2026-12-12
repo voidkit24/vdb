@@ -23,7 +23,7 @@ A lightweight, high-performance in-memory database written in Go with persistent
 ### Installation
 
 ```bash
-git clone https://github.com/MrWaifu24/vdb.git
+git clone https://github.com/voidkit24/vdb.git
 cd vdb
 go mod tidy
 ```
